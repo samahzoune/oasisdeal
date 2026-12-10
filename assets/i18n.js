@@ -1,4 +1,4 @@
-/* OasisDeal lightweight i18n — FR + AR, English is the fallback.
+/* OasisDeal lightweight i18n — FR + AR + ES, English is the fallback.
    Elements opt in with data-i18n="key" (text) or data-i18n-ph="key" (placeholder).
    JS-generated strings use window.odT('key','English default'). */
 (function () {
