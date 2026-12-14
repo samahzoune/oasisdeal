@@ -13,6 +13,10 @@
     {
       "pattern": "oasisdeal.com",
       "custom_domain": true
+    },
+    {
+      "pattern": "travel.oasisdeal.com",
+      "custom_domain": true
     }
   ],
   "vars": {

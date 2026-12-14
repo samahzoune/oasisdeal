@@ -12,7 +12,8 @@ const CACHE_PATH = path.join(ROOT, 'data', 'es-translations.json');
 const ORIGIN = 'https://oasisdeal.com';
 const EXCLUDED_DIRS = new Set([
   '.git', '.wrangler', 'node_modules', 'src', 'assets', 'images', 'data',
-  'docs', 'instagram', 'pinterest', 'tiktok', 'social-assets', 'fr', 'ar', 'es'
+  'docs', 'instagram', 'pinterest', 'tiktok', 'social-assets', 'fr', 'ar', 'es',
+  'travel-subdomain'
 ]);
 const TEXT_BLOCKS = new Set([
   'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'li', 'button', 'label', 'summary',

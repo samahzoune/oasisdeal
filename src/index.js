@@ -16,6 +16,40 @@ export default {
       url.hostname = 'oasisdeal.com';
       return Response.redirect(url.toString(), 301);
     }
+    if (url.hostname === 'travel.oasisdeal.com') {
+      // The travel subdomain is served from a dedicated static-asset folder.
+      // Keep shared site assets at their normal root paths and map content URLs
+      // to files without exposing the internal folder in the browser URL.
+      if (url.pathname.startsWith('/assets/') || url.pathname.startsWith('/images/')) {
+        return env.ASSETS.fetch(request);
+      }
+      if (url.pathname === '/index.html' || url.pathname.endsWith('.html') || (url.pathname.length > 1 && url.pathname.endsWith('/'))) {
+        let canonicalPath = url.pathname;
+        if (canonicalPath === '/index.html') canonicalPath = '/';
+        else canonicalPath = canonicalPath.replace(/\/index\.html$/i, '/').replace(/\.html$/i, '').replace(/\/$/, '');
+        const canonical = new URL(request.url);
+        canonical.pathname = canonicalPath || '/';
+        return Response.redirect(canonical.toString(), 301);
+      }
+      let assetPath;
+      if (url.pathname === '/robots.txt' || url.pathname === '/sitemap.xml') {
+        assetPath = '/travel-subdomain' + url.pathname;
+      } else {
+        let pagePath = url.pathname;
+        if (pagePath === '/' || pagePath === '') pagePath = '/index.html';
+        else if (!/\.[a-z0-9]{1,8}$/i.test(pagePath)) pagePath += '.html';
+        assetPath = '/travel-subdomain' + pagePath;
+      }
+      const assetUrl = new URL(request.url);
+      assetUrl.pathname = assetPath;
+      return env.ASSETS.fetch(new Request(assetUrl.toString(), request));
+    }
+    if (url.hostname === 'oasisdeal.com' && (url.pathname === '/travel-subdomain' || url.pathname.startsWith('/travel-subdomain/'))) {
+      const canonical = new URL(request.url);
+      canonical.hostname = 'travel.oasisdeal.com';
+      canonical.pathname = canonical.pathname.slice('/travel-subdomain'.length) || '/';
+      return Response.redirect(canonical.toString(), 301);
+    }
     if (request.method === 'POST' && url.pathname === '/api/contact') {
       return handleContact(request, env);
     }

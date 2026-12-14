@@ -7,6 +7,7 @@ const originalWrite=fs.writeFileSync;
 fs.writeFileSync=function(...args){for(let i=0;;i++){try{return originalWrite.apply(fs,args);}catch(e){if(i===10||!['UNKNOWN','EBUSY','EPERM'].includes(e.code))throw e;Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,200);}}};
 function write(file,html){for(let i=0;;i++){try{fs.writeFileSync(file,html);return;}catch(e){if(i===10)throw e;Atomics.wait(new Int32Array(new SharedArrayBuffer(4)),0,0,300);}}}
 for(const name of ['airports','destinations','blog','rights','routes'])require(path.join(root,`build-${name}.cjs`));
+require(path.join(root,'build-travel-subdomain.cjs'));
 const source=fs.readFileSync('assets/i18n.js','utf8');
 const dict=vm.runInNewContext('('+source.slice(source.indexOf('var T =')+7,source.indexOf('var RTL')).trim().replace(/;$/,'')+')');
 const base=['index','hotels','cars','transfers','esim','compensation'],langs=['en','fr','ar'];
@@ -32,7 +33,7 @@ for(const name of base){
  }
 }
 const words={en:['Cookie preferences','Flight search stays available if you decline; optional ads, partner tools and analytics load after consent.','Cookie Policy','Decline','Accept'],fr:['Préférences cookies','La recherche de vols reste disponible si vous refusez ; les publicités, outils partenaires et statistiques facultatifs ne se chargent qu’après votre accord.','Politique cookies','Refuser','Accepter'],ar:['تفضيلات الكوكيز','يظل البحث عن الرحلات متاحًا إذا رفضت؛ ولا تُحمّل الإعلانات الاختيارية وأدوات الشركاء والإحصاءات إلا بعد موافقتك.','سياسة الكوكيز','رفض','موافق']};
-function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.name.startsWith('.')||['node_modules','src','instagram','pinterest','tiktok'].includes(e.name)?[]:e.isDirectory()?walk(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]);}
+function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.name.startsWith('.')||['node_modules','src','instagram','pinterest','tiktok','travel-subdomain'].includes(e.name)?[]:e.isDirectory()?walk(path.join(dir,e.name)):e.name.endsWith('.html')?[path.join(dir,e.name)]:[]);}
 for(const file of walk(root)){
  if(path.basename(file).startsWith('google'))continue;
  const $=load(fs.readFileSync(file,'utf8')),lang=$('html').attr('lang')||'en',t=words[lang]||words.en;
