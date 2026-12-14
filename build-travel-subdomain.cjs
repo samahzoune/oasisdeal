@@ -10,6 +10,7 @@ const OUT = path.join(ROOT, 'travel-subdomain');
 const HOST = 'https://travel.oasisdeal.com';
 const DATE = '2026-12-14';
 const OG = 'https://oasisdeal.com/images/og-default.png';
+const LOGO_MARK = '<svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="15" fill="#E8A33D"/><path d="M16 22c0-7 3-10 8-11-1 6-3 9-8 11z" fill="#241F5E"/><path d="M16 22c0-7-3-10-8-11 1 6 3 9 8 11z" fill="#4B3FCB"/><rect x="14.6" y="20" width="2.8" height="5" rx="1" fill="#241F5E"/></svg>';
 
 const articles = [
   {
@@ -173,7 +174,7 @@ function articleJsonLd(a, url) {
     datePublished: DATE,
     dateModified: DATE,
     author: { '@type': 'Organization', name: 'OasisDeal Travel Desk', url: 'https://oasisdeal.com/about' },
-    publisher: { '@type': 'Organization', name: 'OasisDeal', logo: { '@type': 'ImageObject', url: 'https://oasisdeal.com/logo-mark.svg' } },
+    publisher: { '@type': 'Organization', name: 'OasisDeal', logo: { '@type': 'ImageObject', url: 'https://oasisdeal.com/favicon.svg' } },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     image: [OG]
   };
@@ -245,7 +246,7 @@ function pageHead(title, description, canonical, schemas, type) {
 }
 
 function navigation() {
-  return '<nav class="nav"><div class="container nav-row"><a class="logo" href="https://oasisdeal.com/"><img src="https://oasisdeal.com/logo-mark.svg" alt="" width="36" height="36"><span class="logo-word">Oasis<span class="pipe">|</span>Deal</span></a><div class="nav-links"><a class="nav-link" href="https://oasisdeal.com/">Flights</a><a class="nav-link" href="https://oasisdeal.com/blog/">Blog</a><a class="nav-link active" href="https://travel.oasisdeal.com/">Travel Guides</a><a class="nav-link" href="https://oasisdeal.com/about">About</a></div></div></nav>';
+  return '<nav class="nav"><div class="container nav-row"><a class="logo" href="https://oasisdeal.com/">' + LOGO_MARK + '<span class="logo-word">Oasis<span class="pipe">|</span>Deal</span></a><div class="nav-links"><a class="nav-link" href="https://oasisdeal.com/">Flights</a><a class="nav-link" href="https://oasisdeal.com/blog/">Blog</a><a class="nav-link active" href="https://travel.oasisdeal.com/">Travel Guides</a><a class="nav-link" href="https://oasisdeal.com/about">About</a></div></div></nav>';
 }
 
 function consentBanner() {
