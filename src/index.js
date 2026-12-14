@@ -36,8 +36,7 @@ export default {
         assetPath = '/travel-subdomain' + url.pathname;
       } else {
         let pagePath = url.pathname;
-        if (pagePath === '/' || pagePath === '') pagePath = '/index.html';
-        else if (!/\.[a-z0-9]{1,8}$/i.test(pagePath)) pagePath += '.html';
+        if (pagePath === '' || pagePath === '/') pagePath = '/';
         assetPath = '/travel-subdomain' + pagePath;
       }
       const assetUrl = new URL(request.url);
