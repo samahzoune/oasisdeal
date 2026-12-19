@@ -7,7 +7,8 @@
 - Flights: https://oasisdeal.com/
 - Flight routes: https://oasisdeal.com/flights/
 - Destinations: https://oasisdeal.com/destinations/
-- Travel guides: https://oasisdeal.com/blog/
+- [Travel planning guides](https://travel.oasisdeal.com/)
+- [OasisDeal blog](https://oasisdeal.com/blog/)
 - Hotels: https://oasisdeal.com/hotels
 - Airport transfers: https://oasisdeal.com/transfers
 - Travel eSIM: https://oasisdeal.com/esim
@@ -17,6 +18,22 @@
 ## Languages
 
 English, French, and Arabic versions use `/fr/` and `/ar/` paths and are linked with hreflang metadata.
+
+## Travel planning library
+
+- [Travel guide hub](https://travel.oasisdeal.com/)
+- [Compare flight prices](https://travel.oasisdeal.com/compare-flight-prices-total-cost)
+- [Airport arrival timing](https://travel.oasisdeal.com/how-early-to-arrive-at-the-airport)
+- [Carry-on and checked baggage](https://travel.oasisdeal.com/carry-on-vs-checked-baggage)
+- [First-flight checklist](https://travel.oasisdeal.com/first-time-flying-checklist)
+- [Missed connections](https://travel.oasisdeal.com/what-to-do-if-you-miss-a-connection)
+- [Transit visas](https://travel.oasisdeal.com/transit-visa-checklist-for-flights)
+- [Overnight layovers](https://travel.oasisdeal.com/overnight-layover-planning)
+- [Round trip versus one-way tickets](https://travel.oasisdeal.com/round-trip-vs-two-one-way-flights)
+- [Multi-city flights](https://travel.oasisdeal.com/how-to-book-multi-city-flights)
+- [Self-transfer flights](https://travel.oasisdeal.com/self-transfer-flights)
+- [Flight price alerts](https://travel.oasisdeal.com/flight-price-tracker)
+- [Layover planning](https://travel.oasisdeal.com/how-long-should-a-layover-be)
 
 ## Editorial and commercial notes
 

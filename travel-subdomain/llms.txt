@@ -1,0 +1,23 @@
+# OasisDeal Travel Guides
+
+> Practical travel-planning guides for flight prices, airports, baggage, tickets, connections and transit documents.
+
+## Guides
+- [How to Book Multi-City Flights: A Practical Guide](https://travel.oasisdeal.com/how-to-book-multi-city-flights): Learn how to book multi-city flights, compare open-jaw and separate tickets, plan each leg, and check baggage, connection and fare rules before paying.
+- [Self-Transfer Flights: What They Are and How to Book Safely](https://travel.oasisdeal.com/self-transfer-flights): Understand self-transfer flights, separate tickets, baggage re-checks and missed-connection risk before choosing a cheap flight itinerary.
+- [Flight Price Tracker: How to Set Alerts and Compare Fares](https://travel.oasisdeal.com/flight-price-tracker): Use a flight price tracker to set fare alerts, follow exact dates or flexible routes, compare ticket details and decide when to book.
+- [How Long Should a Layover Be? A Connection Planning Guide](https://travel.oasisdeal.com/how-long-should-a-layover-be): Find out how to judge layover time by ticket type, airport, immigration, baggage and terminal changes instead of relying on one universal rule.
+- [How to Compare Flight Prices and Find the Real Trip Cost](https://travel.oasisdeal.com/compare-flight-prices-total-cost): Compare flights fairly by checking the full itinerary, baggage, fees, seller, ticket terms and final checkout total before choosing a fare.
+- [How Early Should You Arrive at the Airport?](https://travel.oasisdeal.com/how-early-to-arrive-at-the-airport): Plan airport arrival time around your airline’s check-in deadline, baggage, airport layout, security, border checks and personal needs.
+- [Carry-On vs Checked Baggage: What to Pack and What to Check](https://travel.oasisdeal.com/carry-on-vs-checked-baggage): Understand the difference between carry-on and checked bags, compare airline allowances and plan around connections and battery safety.
+- [First Time Flying: A Step-by-Step Airport Checklist](https://travel.oasisdeal.com/first-time-flying-checklist): A practical first-flight checklist covering booking details, travel documents, check-in, baggage, airport security and boarding.
+- [Missed a Connecting Flight? What to Do Next](https://travel.oasisdeal.com/what-to-do-if-you-miss-a-connection): Steps to take after a missed connection, with guidance on one-ticket itineraries, separate bookings, rebooking, evidence and expenses.
+- [Do You Need a Transit Visa? A Flight Connection Checklist](https://travel.oasisdeal.com/transit-visa-checklist-for-flights): Learn what to check for a transit visa, including your passport, transit airport, airside or landside route, baggage and separate tickets.
+- [How to Plan an Overnight Layover](https://travel.oasisdeal.com/overnight-layover-planning): Plan an overnight flight layover by checking airport access, visas, baggage, hotel location, transport and a backup for separate tickets.
+- [Round-Trip vs Two One-Way Flights: How to Compare](https://travel.oasisdeal.com/round-trip-vs-two-one-way-flights): Compare round-trip and separate one-way flights by total fare, flexibility, ticket rules, baggage, connections and who helps if plans change.
+
+## Editorial notes
+
+- Use the linked airline, airport and government sources for current route-specific rules.
+- Prices, schedules and policies can change. Confirm the current booking terms before travel.
+- These guides offer general planning information and do not replace official advice.
